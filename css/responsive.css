@@ -1,0 +1,143 @@
+/* ==========================
+      RESPONSIVE DESIGN
+========================== */
+
+@media(max-width:1200px){
+
+.hero-content h1{
+
+font-size:55px;
+
+}
+
+}
+
+@media(max-width:992px){
+
+nav{
+
+padding:20px;
+
+}
+
+nav ul{
+
+gap:15px;
+
+}
+
+.hero-content h1{
+
+font-size:48px;
+
+}
+
+.hero-content h3{
+
+font-size:35px;
+
+}
+
+section{
+
+padding:100px 7%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+flex-direction:column;
+gap:15px;
+
+}
+
+nav ul{
+
+flex-wrap:wrap;
+justify-content:center;
+
+}
+
+.hero-content h1{
+
+font-size:40px;
+
+}
+
+.hero-content h3{
+
+font-size:30px;
+
+}
+
+.title{
+
+font-size:32px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.envelope{
+
+padding:30px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.hero-content h1{
+
+font-size:30px;
+
+}
+
+.hero-content h3{
+
+font-size:26px;
+
+}
+
+.hero-content p{
+
+font-size:15px;
+
+}
+
+.btn{
+
+padding:14px 28px;
+
+}
+
+.title{
+
+font-size:26px;
+
+}
+
+.quote-box{
+
+font-size:18px;
+
+padding:30px;
+
+}
+
+}

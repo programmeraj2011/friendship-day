@@ -1,0 +1,444 @@
+/* ===========================================
+        FRIENDSHIP DAY ANIMATIONS
+=========================================== */
+
+/* Background */
+
+@keyframes gradientBG{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* Floating Glow */
+
+@keyframes blob1{
+
+0%{
+
+transform:
+translate(0,0)
+scale(1);
+
+}
+
+50%{
+
+transform:
+translate(80px,50px)
+scale(1.15);
+
+}
+
+100%{
+
+transform:
+translate(0,0)
+scale(1);
+
+}
+
+}
+
+@keyframes blob2{
+
+0%{
+
+transform:
+translate(0,0)
+scale(1);
+
+}
+
+50%{
+
+transform:
+translate(-70px,-60px)
+scale(1.1);
+
+}
+
+100%{
+
+transform:
+translate(0,0)
+scale(1);
+
+}
+
+}
+
+/* Twinkle */
+
+@keyframes twinkle{
+
+0%{
+
+opacity:.15;
+
+}
+
+50%{
+
+opacity:.45;
+
+}
+
+100%{
+
+opacity:.15;
+
+}
+
+}
+
+/* Floating Hearts */
+
+@keyframes float{
+
+0%{
+
+transform:
+translateY(0)
+rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-110vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* Fade Up */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+/* Fade */
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/* Pulse */
+
+@keyframes pulse{
+
+0%{
+
+transform:
+rotate(45deg)
+scale(1);
+
+}
+
+50%{
+
+transform:
+rotate(45deg)
+scale(1.15);
+
+}
+
+100%{
+
+transform:
+rotate(45deg)
+scale(1);
+
+}
+
+}
+
+/* Zoom */
+
+@keyframes zoom{
+
+0%{
+
+transform:scale(.8);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+/* Shine */
+
+@keyframes shine{
+
+0%{
+
+left:-120%;
+
+}
+
+100%{
+
+left:150%;
+
+}
+
+}
+
+/* Button Bounce */
+
+@keyframes bounce{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Hero Glow */
+
+@keyframes heroGlow{
+
+0%{
+
+text-shadow:
+
+0 0 10px #ff4fa7;
+
+}
+
+50%{
+
+text-shadow:
+
+0 0 25px #ff4fa7,
+
+0 0 40px #8b5cf6,
+
+0 0 70px #48c6ff;
+
+}
+
+100%{
+
+text-shadow:
+
+0 0 10px #ff4fa7;
+
+}
+
+}
+
+/* Floating */
+
+@keyframes floating{
+
+0%{
+
+transform:
+translateY(0px);
+
+}
+
+50%{
+
+transform:
+translateY(-15px);
+
+}
+
+100%{
+
+transform:
+translateY(0px);
+
+}
+
+}
+
+/* Rotate */
+
+@keyframes rotateSlow{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* Letter Pop */
+
+@keyframes letterPop{
+
+0%{
+
+transform:
+
+translate(-50%,-30%)
+
+scale(.7);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:
+
+translate(-50%,-50%)
+
+scale(1);
+
+opacity:1;
+
+}
+
+}
+
+/* Neon */
+
+@keyframes neon{
+
+0%{
+
+box-shadow:
+
+0 0 10px #ff4fa7;
+
+}
+
+50%{
+
+box-shadow:
+
+0 0 20px #ff4fa7,
+
+0 0 40px #8b5cf6,
+
+0 0 70px #48c6ff;
+
+}
+
+100%{
+
+box-shadow:
+
+0 0 10px #ff4fa7;
+
+}
+
+}
+
+/* Cursor Glow */
+
+@keyframes cursor{
+
+0%{
+
+transform:
+
+translate(-50%,-50%)
+
+scale(1);
+
+}
+
+50%{
+
+transform:
+
+translate(-50%,-50%)
+
+scale(1.4);
+
+}
+
+100%{
+
+transform:
+
+translate(-50%,-50%)
+
+scale(1);
+
+}
+
+}
